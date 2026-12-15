@@ -1,0 +1,14 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_tall" android:padding="18dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LUMORA" android:textColor="#E6DFFF" android:textSize="10sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Свободно" android:textColor="#FFFFFF" android:textSize="19sp" android:textStyle="bold" android:layout_marginTop="20dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textColor="#FFFFFF" android:textSize="43sp" android:textStyle="bold" android:layout_marginTop="18dp" />
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#66FFFFFF" android:layout_marginTop="20dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Сегодня уроков нет" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" android:layout_marginTop="18dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Можно спокойно отдыхать" android:textColor="#E6DFFF" android:textSize="11sp" android:layout_marginTop="7dp" />
+        <View android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Следующий учебный день\nзавтра" android:textColor="#F0E9FF" android:textSize="11sp" />
+    </LinearLayout>
+</FrameLayout>
